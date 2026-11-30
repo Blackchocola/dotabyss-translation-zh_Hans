@@ -1,5 +1,5 @@
 {
-  "names": "904cfd03b461f7b9550d6f926d4a226a",
+  "names": "5529028ee7d4c8fde6f7c7b4ad6a1d80",
   "ui_texts": "0fe9ffb73fc0895dd89ea659abcf172d",
   "static": "ffc67da4bec209fea9fb885cde3d89f2",
   "novels": {
@@ -1188,7 +1188,10 @@
     "hmr_10170100031": "d41d8cd98f00b204e9800998ecf8427e",
     "evs_10600040101": "ae420ce97b74926c2617f59b63f5771b",
     "men_10170100002": "25e0e9de31757b6c223ba00b87efd59a",
-    "men_10170100003": "78e9ce0f15de984ee297b5198f5e4e1d"
+    "men_10170100003": "78e9ce0f15de984ee297b5198f5e4e1d",
+    "evs_10300060101": "33e9ee1a99b85811fc261a9dfd326b42",
+    "evs_10300060201": "ebabaa6213757d6c064691a4b11821e9",
+    "evs_10400010101": "99eff392f96b46aa27d1b3d419953ab8"
   },
   "add_on": {
     "ui_misc": "eebbe3579655e6b88103ca4631b669e6"
@@ -1196,18 +1199,18 @@
   "other": {
     "abyss_code": "d41d8cd98f00b204e9800998ecf8427e",
     "bar": "693cf9c56b7c1f1ee33928304c418e97",
-    "dialogue": "a5e2fd2684a50b6567a72aa1c7327410",
+    "dialogue": "aa7800f60ac5ed49dd2ebd14b4cfe2e3",
     "dictionary": "d41d8cd98f00b204e9800998ecf8427e",
     "equipment_effect": "1b2a8afdb4b98f8c941bc7ab34a46ed1",
-    "facility": "f1a72c9e249b72e6a85408cf76c760c0",
+    "facility": "58e81b8e5bff1bfecc901adedc30d1e9",
     "materials": "38dd9eed6f80389d11369cb0a707f246",
-    "mission": "cf3563276c75f62592844daf5f878a3b",
-    "system": "74c0757391a13863909cef0adea5661f",
-    "ui_misc": "03b0c98638fac6f2873dbf5abbbf7422",
+    "mission": "32cc12bab23030d5a627498e468f2c6d",
+    "system": "b6c212ebb7dd5d19099618ba432ff887",
+    "ui_misc": "35b6c56c7fd98e43eb13d110b87143c1",
     "titles": "b61ddf3fe7db0891e4e6ebf26da5f07b"
   },
   "hash": "39dc5d0ea292229b827e36319ed5effe",
-  "titles": "a144c05e1081ddd1685b9582e369fb81",
-  "ability_descriptions": "0d2be91099d2388d9543f2ba509c725f",
-  "descriptions": "641b1f2eb1634e35b13f92ef3d5125e2"
+  "titles": "8e173cfeb0e5cefbd6bdb418cb63d14d",
+  "ability_descriptions": "86cbae6038b3dd6cf1cd9efa9e8af5da",
+  "descriptions": "4e8d94d8db64789f9a33cb278429c8e6"
 }
