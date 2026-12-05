@@ -29,13 +29,13 @@ CDN = https://gh-proxy.com/https://raw.githubusercontent.com/Blackchocola/dotaby
 | 路径 | 内容 |
 |------|------|
 | `manifest/zh_Hans.json` | 各文件版本哈希 |
-| `novels/<场景ID>/zh_Hans.json` | 剧情对话（1189 个场景） |
-| `names/zh_Hans.json` | 角色名（654 条） |
+| `novels/<场景ID>/zh_Hans.json` | 剧情对话（1190 个场景） |
+| `names/zh_Hans.json` | 角色名（656 条） |
 | `ui_texts/`, `m_*/` | 界面文字与各数据表（道具、技能、任务等） |
 | `other/<分类>/`, `add-on/<分类>/` | 机翻补充 / 社区人工校对 |
 | `titles/`, `ability_descriptions/` | 剧情标题、技能描述 |
 
-统计：1335 个文件，12.2 MB，生成于 2026-11-30。
+统计：1336 个文件，12.3 MB，生成于 2026-12-05。
 
 ## 说明
 

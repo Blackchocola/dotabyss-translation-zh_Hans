@@ -1,5 +1,5 @@
 {
-  "names": "5529028ee7d4c8fde6f7c7b4ad6a1d80",
+  "names": "ae1e160bccbbffc5c55a37cc68455610",
   "ui_texts": "0fe9ffb73fc0895dd89ea659abcf172d",
   "static": "ffc67da4bec209fea9fb885cde3d89f2",
   "novels": {
@@ -1191,26 +1191,27 @@
     "men_10170100003": "78e9ce0f15de984ee297b5198f5e4e1d",
     "evs_10300060101": "33e9ee1a99b85811fc261a9dfd326b42",
     "evs_10300060201": "ebabaa6213757d6c064691a4b11821e9",
-    "evs_10400010101": "99eff392f96b46aa27d1b3d419953ab8"
+    "evs_10400010101": "99eff392f96b46aa27d1b3d419953ab8",
+    "evs_10300060301": "6b24ddfe55ed5e9405d2231343c658a8"
   },
   "add_on": {
     "ui_misc": "eebbe3579655e6b88103ca4631b669e6"
   },
   "other": {
     "abyss_code": "d41d8cd98f00b204e9800998ecf8427e",
-    "bar": "693cf9c56b7c1f1ee33928304c418e97",
+    "bar": "661ac81d4fc37228a0bbe8f2b4ec9547",
     "dialogue": "aa7800f60ac5ed49dd2ebd14b4cfe2e3",
     "dictionary": "d41d8cd98f00b204e9800998ecf8427e",
-    "equipment_effect": "1b2a8afdb4b98f8c941bc7ab34a46ed1",
-    "facility": "58e81b8e5bff1bfecc901adedc30d1e9",
-    "materials": "38dd9eed6f80389d11369cb0a707f246",
-    "mission": "32cc12bab23030d5a627498e468f2c6d",
-    "system": "b6c212ebb7dd5d19099618ba432ff887",
-    "ui_misc": "35b6c56c7fd98e43eb13d110b87143c1",
+    "equipment_effect": "3d677880259a7719758e1d59dcf5d62f",
+    "facility": "5d6611ed830db7fb0a4af967eecfd348",
+    "materials": "35f9ad35c364b0245bbc0241dfd91f46",
+    "mission": "19aff7ce03dd6d37d70c5f02935c7469",
+    "system": "8e7611751d48358343ee7da8496b3faa",
+    "ui_misc": "dcf4abfea733dcb14414511da02ab960",
     "titles": "b61ddf3fe7db0891e4e6ebf26da5f07b"
   },
   "hash": "39dc5d0ea292229b827e36319ed5effe",
-  "titles": "8e173cfeb0e5cefbd6bdb418cb63d14d",
-  "ability_descriptions": "86cbae6038b3dd6cf1cd9efa9e8af5da",
-  "descriptions": "4e8d94d8db64789f9a33cb278429c8e6"
+  "titles": "a226ff49107d4dc05f2311e12ba105bd",
+  "ability_descriptions": "7c02d67d11960f6125e33cbc2a3c8c37",
+  "descriptions": "8a5d9fc10583725f3cff4993e74f6791"
 }
