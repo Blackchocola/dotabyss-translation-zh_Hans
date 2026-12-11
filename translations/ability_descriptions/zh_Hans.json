@@ -343,5 +343,6 @@
   "【発動条件】紋章：衝撃が5以上のとき\n【効果】紋章：衝撃を5消費し、通常攻撃が自身の前方範囲内にいる敵全体に【1HIT / 合計{170.8%}】ダメージ / 被ダメージUP【{7.1%} / 10秒】を付与に変化": "【发动条件】纹章：冲击为5以上时\n【效果】消耗5个纹章：冲击，普通攻击变为对自身前方范围内所有敌人造成【1HIT / 合计{170.8%}】伤害 / 赋予受到伤害UP【{7.1%} / 10秒】",
   "紋章：衝撃を消費したとき、自身にスキル与ダメージUP【{9.5%} / 15秒】を付与 / ダメージを受けたとき、【25%】の確率で自身に紋章：衝撃を【1】付与": "消耗纹章：冲击时，赋予自身技能伤害UP【{9.5%} / 15秒】 / 受到伤害时，有【25%】概率赋予自身纹章：冲击【1】",
   "自身の最大HPが【{19%}】上昇 / 敵を倒したとき、【30%】の確率で光・闇・無属性の味方フロント全体に紋章：衝撃を【1】付与": "自身最大HP提升【{19%}】 / 击败敌人时，有【30%】概率赋予光·暗·无属性我方前排全体纹章：冲击【1】",
-  "最も近い敵1体に【1HIT / 合計{[IMPACTSUCCEED.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に会心ダメージ倍率UP【{[IMPACTFAILED.PRJCTL.LAND.CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 会心が1回発動するまで継続】を付与": "对最近的1名敌人造成【1HIT / 合计{[IMPACTSUCCEED.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】伤害 / 赋予自身会心伤害倍率UP【{[IMPACTFAILED.PRJCTL.LAND.CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 持续至会心发动1次】"
+  "最も近い敵1体に【1HIT / 合計{[IMPACTSUCCEED.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に会心ダメージ倍率UP【{[IMPACTFAILED.PRJCTL.LAND.CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 会心が1回発動するまで継続】を付与": "对最近的1名敌人造成【1HIT / 合计{[IMPACTSUCCEED.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】伤害 / 赋予自身会心伤害倍率UP【{[IMPACTFAILED.PRJCTL.LAND.CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 持续至会心发动1次】",
+  "キャラ名７文字": "角色名7文字"
 }
