@@ -1,5 +1,5 @@
 {
-  "names": "4f0f78e6ac9f647af61beb1d41406c7c",
+  "names": "26f918fda9637e54be00a31f1987b861",
   "ui_texts": "0fe9ffb73fc0895dd89ea659abcf172d",
   "static": "ffc67da4bec209fea9fb885cde3d89f2",
   "novels": {
@@ -1202,26 +1202,32 @@
     "evs_10200080601": "2699452d8d92f1ab37ef121b637ed71b",
     "evs_10200080701": "f0cddc1b8f204a921a1a8cd6e75b61f2",
     "evs_10200080801": "6605924844d1b930c26f4a4cb62dac50",
-    "evs_10400010202": "d6c34aab6a73ab379ea6b2005b69d0ba"
+    "evs_10400010202": "d6c34aab6a73ab379ea6b2005b69d0ba",
+    "hmr_11120100013": "5efcfea943024d6a2666a76032554e1e",
+    "hmn_11120100001": "9b60767217fdc857aa735fd5d9da148b",
+    "hmr_11120100012": "8104dd8c5d559b858a05e0465912399a",
+    "hmn_11120100002": "c2da13b079ac846419d2204750599a72",
+    "hmr_11120100032": "222f9151b55184592190a32f420f920e",
+    "hmr_11120100033": "0f72b937b550a9998c63f07b346fc8f8"
   },
   "add_on": {
     "ui_misc": "eebbe3579655e6b88103ca4631b669e6"
   },
   "other": {
     "abyss_code": "dd7698f74145946a3d0d002f9f3a1c43",
-    "bar": "a3b8c902256b2306c111fe5a3a17ca2f",
-    "dialogue": "e004031352f915ed8e8fcc9c2bb784de",
+    "bar": "c22dd588b097ed05a5fe8c0069cdf653",
+    "dialogue": "2a90b4747273508a9bfc4113fe0b90f8",
     "dictionary": "d41d8cd98f00b204e9800998ecf8427e",
     "equipment_effect": "24189a5a01ffeed3e6fff8ac74fc6218",
-    "facility": "27233dad83266ea335f230279a45fa87",
+    "facility": "8a27498743e97d4c9f0d7e49f9d8e465",
     "materials": "df2fa0f191e2e95a6bfbd54c8ceb16bf",
-    "mission": "79170a99751b6b01824c91bbf64937db",
-    "system": "c2c148ed9afd02e68bcdc66ca7403f25",
-    "ui_misc": "576617ad8908d6603fe8e8a9ca4fea38",
+    "mission": "bd522d263f32280a232032973085e90c",
+    "system": "e2b6ef4c03e74e7adcb64a76145ecb08",
+    "ui_misc": "0473ccec58e09170e6e253a3f21c6b6d",
     "titles": "b61ddf3fe7db0891e4e6ebf26da5f07b"
   },
   "hash": "39dc5d0ea292229b827e36319ed5effe",
-  "titles": "e19dd241361b44229aee5fd06af05870",
-  "ability_descriptions": "0de161dbb733436f3ad757b0c52cf9d8",
-  "descriptions": "44d5a09f57f9e4d818a148c927991395"
+  "titles": "be30e2b4d88e7a5e200bb1ff113d8952",
+  "ability_descriptions": "26efa2965f071f1adf29e7b1f3e93b73",
+  "descriptions": "48b49a8043009261c02e2d07650327a2"
 }
